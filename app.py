@@ -40,5 +40,5 @@ if upload_file is not None:
   
   #10. Display Result
   st.success(f"Predicted Digit:{predict_digit}")
-  st.write(f"Confidence: {confidence:.2f}%"
+  st.write(f"Confidence: {confidence:.2f}%")
 
