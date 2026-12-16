@@ -20,7 +20,7 @@ upload_file = st.file_uploader(
 #5. Process Uploaded Image
 if upload_file is not None:
   image = Image.open(upload_file).convert("L")
-  st.image(image,caption=Uploaded_Image)
+  st.image(image,caption=Uploaded Image)
   image = image.resize((28,28))
   #Convert image to NumPy array
   image_array = np.array(image)
