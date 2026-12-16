@@ -39,6 +39,6 @@ if upload_file is not None:
   predict_digit = np.argmax(prediction)*100
   
   #10. Display Result
-  st.succes(f"Predicted Digit:{predict_digit}")
+  st.success(f"Predicted Digit:{predict_digit}")
   st.write(f"confidence:{confidence:.2f}%")
 
