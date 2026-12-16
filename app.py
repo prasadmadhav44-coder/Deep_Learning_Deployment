@@ -25,20 +25,20 @@ if upload_file is not None:
   #Convert image to NumPy array
   image_array = np.array(image)
 
-#6. Convert IMage To Array
-image_array = 255 - image_array
-
-#7. Normalize Image
-image_array = image_array/255.0
-
-#8. Reshape Image
-image_array = image_array.reshape(1,28,28,1)
-
-#9. Prediction Image
-prediction = model.predict(image_array)
-predict_digit = np.argmax(prediction)*100
-
-#10. Display Result
-st.succes(f"Predicted Digit:{predict_digit}")
-st.write(f"confidence:{confidence:.2f}%")
+  #6. Convert IMage To Array
+  image_array = 255 - image_array
+  
+  #7. Normalize Image
+  image_array = image_array/255.0
+  
+  #8. Reshape Image
+  image_array = image_array.reshape(1,28,28,1)
+  
+  #9. Prediction Image
+  prediction = model.predict(image_array)
+  predict_digit = np.argmax(prediction)*100
+  
+  #10. Display Result
+  st.succes(f"Predicted Digit:{predict_digit}")
+  st.write(f"confidence:{confidence:.2f}%")
 
