@@ -2,7 +2,7 @@
 import streamlit as st
 import tensorflow as tf
 import numpy as np
-from PIL import image, imageOps
+from PIL import Image, ImageOps
 
 #2. load trained CNN model
 
